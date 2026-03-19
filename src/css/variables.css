@@ -1,0 +1,19 @@
+:root {
+  --bg:            #0a0c0f;
+  --bg2:           #111418;
+  --bg3:           #181c22;
+  --border:        rgba(255,255,255,0.07);
+  --border-bright: rgba(255,255,255,0.15);
+  --text:          #e8eaf0;
+  --text2:         #7a8290;
+  --text3:         #4a5060;
+  --accent:        #00e5a0;
+  --accent2:       #00b8ff;
+  --accent3:       #ff6b35;
+  --accent4:       #a259ff;
+  --warn:          #ffcc00;
+  --danger:        #ff3d5c;
+  --radius:        8px;
+  --font-sans:     'IBM Plex Sans', sans-serif;
+  --font-mono:     'IBM Plex Mono', monospace;
+}
