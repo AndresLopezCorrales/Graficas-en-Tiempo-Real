@@ -4,7 +4,7 @@
 
 ## Screenshots
 
-<img src="./src/img/image.png" alt="Dashboard" width="600"/>
+<img src="./src/img/image.png" alt="Dashboard" width="800"/>
 
 ### Backend
 
